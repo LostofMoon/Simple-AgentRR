@@ -11,3 +11,12 @@ weights/
 # 本地隔离环境与临时下载的模型权重
 .venv/
 models/
+
+# Python 构建产物
+*.egg-info/
+dist/
+build/
+
+# 数据构造调试探针（仅用于校验转换器，非正式结果）
+local_experiments/split_probe/
+local_experiments/split_probe2/
