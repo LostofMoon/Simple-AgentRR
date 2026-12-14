@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "data_path": "agent_rr/train/train_data_example",
+    "domain": null,
+    "embedder_path": "models/models/Qwen--Qwen3-Embedding-0.6B/snapshots/master",
+    "reranker_path": null,
+    "max_tasks_per_app": 6,
+    "device": "local-cpu (no emulator used)",
+    "load_and_setup_seconds": 0.6,
+    "total_seconds": 16.6
+  },
+  "total": {
+    "apps": 1,
+    "tasks": 6,
+    "total_steps": 42,
+    "cache_hits": 35,
+    "cache_misses": 7,
+    "reuse_rate": 0.8333,
+    "generate_cnt": 7
+  },
+  "per_app": {
+    "微信": {
+      "tasks": 6,
+      "total_steps": 42,
+      "cache_hits": 35,
+      "cache_misses": 7,
+      "seconds": 16.03
+    }
+  },
+  "detail": {
+    "微信": {
+      "tasks": 6,
+      "total_steps": 42,
+      "cache_hits": 35,
+      "cache_misses": 7,
+      "seconds": 16.03,
+      "detail": [
+        {
+          "task": "发一条微信朋友圈，内容为和朋友们聚会很开心",
+          "cache_hits": 0,
+          "cache_misses": 7,
+          "steps": 7,
+          "generate_cnt": 7,
+          "seconds": 2.79
+        },
+        {
+          "task": "发一条微信朋友圈，内容为今日早餐打卡",
+          "cache_hits": 7,
+          "cache_misses": 0,
+          "steps": 7,
+          "generate_cnt": 7,
+          "seconds": 2.7
+        },
+        {
+          "task": "发一条微信朋友圈，内容为努力工作的一天",
+          "cache_hits": 7,
+          "cache_misses": 0,
+          "steps": 7,
+          "generate_cnt": 7,
+          "seconds": 2.78
+        },
+        {
+          "task": "发一条微信朋友圈，内容为周末快乐",
+          "cache_hits": 7,
+          "cache_misses": 0,
+          "steps": 7,
+          "generate_cnt": 7,
+          "seconds": 2.59
+        },
+        {
+          "task": "发一条微信朋友圈，内容为工作加油",
+          "cache_hits": 7,
+          "cache_misses": 0,
+          "steps": 7,
+          "generate_cnt": 7,
+          "seconds": 2.58
+        },
+        {
+          "task": "给alice发一条微信，内容为你好",
+          "cache_hits": 7,
+          "cache_misses": 0,
+          "steps": 7,
+          "generate_cnt": 7,
+          "seconds": 2.59
+        }
+      ]
+    }
+  }
+}

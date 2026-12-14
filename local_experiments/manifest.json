@@ -1,0 +1,32 @@
+[
+  {
+    "file": "full_wechat_reranker.json",
+    "sha256_16": "f630bfa32de37b77",
+    "tasks": 23,
+    "total_steps": 150,
+    "cache_hits": 68,
+    "cache_misses": 82,
+    "reuse_rate": 0.4533,
+    "seconds": 145.6
+  },
+  {
+    "file": "full_wechat_noreranker.json",
+    "sha256_16": "ccdd3d98c92a020a",
+    "tasks": 23,
+    "total_steps": 153,
+    "cache_hits": 106,
+    "cache_misses": 47,
+    "reuse_rate": 0.6928,
+    "seconds": 61.0
+  },
+  {
+    "file": "smoke_6b.json",
+    "sha256_16": "686f113e82125049",
+    "tasks": 6,
+    "total_steps": 42,
+    "cache_hits": 35,
+    "cache_misses": 7,
+    "reuse_rate": 0.8333,
+    "seconds": 16.6
+  }
+]

@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "data_path": "agent_rr/train/train_data_example",
+    "domain": null,
+    "embedder_path": "models/models/Qwen--Qwen3-Embedding-0.6B/snapshots/master",
+    "reranker_path": "models/models/Qwen--Qwen3-Reranker-0.6B/snapshots/master",
+    "max_tasks_per_app": 0,
+    "device": "local-cpu (no emulator used)",
+    "load_and_setup_seconds": 0.9,
+    "total_seconds": 145.6
+  },
+  "total": {
+    "apps": 1,
+    "tasks": 23,
+    "total_steps": 150,
+    "cache_hits": 68,
+    "cache_misses": 82,
+    "reuse_rate": 0.4533,
+    "generate_cnt": 82
+  },
+  "per_app": {
+    "微信": {
+      "tasks": 23,
+      "total_steps": 150,
+      "cache_hits": 68,
+      "cache_misses": 82,
+      "seconds": 144.61
+    }
+  },
+  "detail": {
+    "微信": {
+      "tasks": 23,
+      "total_steps": 150,
+      "cache_hits": 68,
+      "cache_misses": 82,
+      "seconds": 144.61,
+      "detail": [
+        {
+          "task": "发一条微信朋友圈，内容为和朋友们聚会很开心",
+          "cache_hits": 0,
+          "cache_misses": 7,
+          "steps": 7,
+          "generate_cnt": 7,
+          "seconds": 2.88
+        },
+        {
+          "task": "发一条微信朋友圈，内容为今日早餐打卡",
+          "cache_hits": 0,
+          "cache_misses": 7,
+          "steps": 7,
+          "generate_cnt": 14,
+          "seconds": 7.58
+        },
+        {
+          "task": "发一条微信朋友圈，内容为努力工作的一天",
+          "cache_hits": 1,
+          "cache_misses": 6,
+          "steps": 7,
+          "generate_cnt": 20,
+          "seconds": 8.05
+        },
+        {
+          "task": "发一条微信朋友圈，内容为周末快乐",
+          "cache_hits": 7,
+          "cache_misses": 0,
+          "steps": 7,
+          "generate_cnt": 20,
+          "seconds": 10.23
+        },
+        {
+          "task": "发一条微信朋友圈，内容为工作加油",
+          "cache_hits": 7,
+          "cache_misses": 0,
+          "steps": 7,
+          "generate_cnt": 20,
+          "seconds": 10.39
+        },
+        {
+          "task": "给alice发一条微信，内容为你好",
+          "cache_hits": 0,
+          "cache_misses": 6,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 4.32
+        },
+        {
+          "task": "给alice发一条微信，内容为下午几点出来",
+          "cache_hits": 6,
+          "cache_misses": 0,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 8.1
+        },
+        {
+          "task": "给alice发一条微信，内容为请查收邮件",
+          "cache_hits": 6,
+          "cache_misses": 0,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 8.21
+        },
+        {
+          "task": "给bob发一条微信，内容为你好",
+          "cache_hits": 6,
+          "cache_misses": 0,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 8.7
+        },
+        {
+          "task": "给bob发一条微信，内容为下午几点出来",
+          "cache_hits": 6,
+          "cache_misses": 0,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 8.07
+        },
+        {
+          "task": "给bob发一条微信，内容为请查收邮件",
+          "cache_hits": 6,
+          "cache_misses": 0,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 8.2
+        },
+        {
+          "task": "给charlie发一条微信，内容为你好",
+          "cache_hits": 6,
+          "cache_misses": 0,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 8.8
+        },
+        {
+          "task": "给charlie发一条微信，内容为下午几点出来",
+          "cache_hits": 6,
+          "cache_misses": 0,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 8.39
+        },
+        {
+          "task": "给charlie发一条微信，内容为请查收邮件",
+          "cache_hits": 6,
+          "cache_misses": 0,
+          "steps": 6,
+          "generate_cnt": 26,
+          "seconds": 8.48
+        },
+        {
+          "task": "搜索并打开微信小程序美团外卖",
+          "cache_hits": 0,
+          "cache_misses": 7,
+          "steps": 7,
+          "generate_cnt": 33,
+          "seconds": 2.4
+        },
+        {
+          "task": "搜索并打开微信小程序肯德基",
+          "cache_hits": 1,
+          "cache_misses": 6,
+          "steps": 7,
+          "generate_cnt": 39,
+          "seconds": 3.32
+        },
+        {
+          "task": "打开微信手机充值服务",
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "steps": 5,
+          "generate_cnt": 44,
+          "seconds": 2.21
+        },
+        {
+          "task": "打开微信生活缴费服务",
+          "cache_hits": 1,
+          "cache_misses": 4,
+          "steps": 5,
+          "generate_cnt": 48,
+          "seconds": 3.01
+        },
+        {
+          "task": "打开微信酒店民宿服务",
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "steps": 5,
+          "generate_cnt": 53,
+          "seconds": 2.19
+        },
+        {
+          "task": "搜索并关注微信公众号机器之心",
+          "cache_hits": 0,
+          "cache_misses": 8,
+          "steps": 8,
+          "generate_cnt": 61,
+          "seconds": 2.42
+        },
+        {
+          "task": "搜索并关注微信公众号人民日报",
+          "cache_hits": 1,
+          "cache_misses": 7,
+          "steps": 8,
+          "generate_cnt": 68,
+          "seconds": 5.69
+        },
+        {
+          "task": "搜索并关注微信公众号物理竞赛",
+          "cache_hits": 1,
+          "cache_misses": 7,
+          "steps": 8,
+          "generate_cnt": 75,
+          "seconds": 6.53
+        },
+        {
+          "task": "搜索并关注微信公众号豆瓣",
+          "cache_hits": 1,
+          "cache_misses": 7,
+          "steps": 8,
+          "generate_cnt": 82,
+          "seconds": 6.44
+        }
+      ]
+    }
+  }
+}

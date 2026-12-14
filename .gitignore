@@ -8,3 +8,6 @@ __pycache__/
 data/
 data_log/
 weights/
+# 本地隔离环境与临时下载的模型权重
+.venv/
+models/
