@@ -1,0 +1,1074 @@
+{
+  "apps": {
+    "微博": {
+      "trajectories": 338,
+      "templates": 16,
+      "instances": 169,
+      "detail": [
+        {
+          "task": "去微博“{input1}”里发个帖子，内容是：“{input5}”",
+          "instances": 13,
+          "len": 8,
+          "candidates": {
+            "input1": 11,
+            "input5": 12
+          }
+        },
+        {
+          "task": "去微博“{input1}”里发个帖子，内容是：“{input5}”",
+          "instances": 9,
+          "len": 8,
+          "candidates": {
+            "input1": 8,
+            "input5": 9
+          }
+        },
+        {
+          "task": "去微博“{input1}”里发个帖子，内容是：“{input4}”",
+          "instances": 18,
+          "len": 7,
+          "candidates": {
+            "input1": 15,
+            "input4": 17
+          }
+        },
+        {
+          "task": "去微博“{input1}”，帮我签到",
+          "instances": 11,
+          "len": 7,
+          "candidates": {
+            "input1": 11
+          }
+        },
+        {
+          "task": "去微博“{input1}”，帮我签到",
+          "instances": 13,
+          "len": 6,
+          "candidates": {
+            "input1": 13
+          }
+        },
+        {
+          "task": "去微博“{input1}”，帮我签到",
+          "instances": 10,
+          "len": 8,
+          "candidates": {
+            "input1": 9
+          }
+        },
+        {
+          "task": "去微博帮我搜索{input1}并关注博主",
+          "instances": 36,
+          "len": 5,
+          "candidates": {
+            "input1": 25
+          }
+        },
+        {
+          "task": "去微博帮我搜索{input3}",
+          "instances": 11,
+          "len": 6,
+          "candidates": {
+            "input3": 11
+          }
+        },
+        {
+          "task": "去微博帮我搜索{input1}并收藏",
+          "instances": 7,
+          "len": 8,
+          "candidates": {
+            "input1": 7
+          }
+        },
+        {
+          "task": "去微博帮我搜索{input1}并评论",
+          "instances": 4,
+          "len": 9,
+          "candidates": {
+            "input1": 4,
+            "input6": 4
+          }
+        },
+        {
+          "task": "去微博给{input1}的最新微博点个赞",
+          "instances": 3,
+          "len": 7,
+          "candidates": {
+            "input1": 2
+          }
+        },
+        {
+          "task": "去微博把“{input3}”设成特别关注",
+          "instances": 5,
+          "len": 8,
+          "candidates": {
+            "input3": 4
+          }
+        },
+        {
+          "task": "去微博把“{input1}”设成特别关注",
+          "instances": 11,
+          "len": 9,
+          "candidates": {
+            "input1": 9
+          }
+        },
+        {
+          "task": "去微博帮我搜索{input1}",
+          "instances": 7,
+          "len": 4,
+          "candidates": {
+            "input1": 6
+          }
+        },
+        {
+          "task": "去微博给用户“{input3}”发一条“{input7}”的私信",
+          "instances": 3,
+          "len": 11,
+          "candidates": {
+            "input3": 3,
+            "input7": 3,
+            "input8": 3
+          }
+        },
+        {
+          "task": "去微博发布一条内容是“{input1}”的微博",
+          "instances": 8,
+          "len": 4,
+          "candidates": {
+            "input1": 8
+          }
+        }
+      ]
+    },
+    "携程": {
+      "trajectories": 318,
+      "templates": 17,
+      "instances": 76,
+      "detail": [
+        {
+          "task": "去携程，给李晓颖订一张从{input2}到{input6}的飞机票，出发日期为2026年1月30日，出发时间为21点00的航班，并立即支付",
+          "instances": 3,
+          "len": 28,
+          "candidates": {
+            "input2": 3,
+            "input6": 3
+          }
+        },
+        {
+          "task": "去携程，给李波订一张从青岛到{input2}的飞机票，出发日期为2026年1月31日，出发时间为14点00的航班，并立即支付",
+          "instances": 6,
+          "len": 27,
+          "candidates": {
+            "input2": 4,
+            "input6": 5
+          }
+        },
+        {
+          "task": "去携程，搜索2026-01-31由{input3}出发，前往{input5}的7日游",
+          "instances": 6,
+          "len": 18,
+          "candidates": {
+            "input3": 6,
+            "input5": 6
+          }
+        },
+        {
+          "task": "去携程，搜索2026-02-03由{input3}出发，前往{input5}的7日游",
+          "instances": 3,
+          "len": 18,
+          "candidates": {
+            "input3": 3,
+            "input5": 3
+          }
+        },
+        {
+          "task": "去携程新增一条姓名为{input3}，身份证号为{input4}，生日为7月8号，性别女，手机号为18339958651的常用旅客信息",
+          "instances": 8,
+          "len": 12,
+          "candidates": {
+            "input3": 3,
+            "input4": 3
+          }
+        },
+        {
+          "task": "去携程帮我搜索北京到{input2}的高铁票",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input2": 3
+          }
+        },
+        {
+          "task": "去携程帮我搜索附近的{input1}",
+          "instances": 3,
+          "len": 5,
+          "candidates": {
+            "input1": 3
+          }
+        },
+        {
+          "task": "去携程，搜索{input1}（日光岩）的2026-01-28门票",
+          "instances": 4,
+          "len": 9,
+          "candidates": {
+            "input1": 4
+          }
+        },
+        {
+          "task": "去携程搜索5月4日从{input2}到石家庄的火车票",
+          "instances": 4,
+          "len": 10,
+          "candidates": {
+            "input2": 4
+          }
+        },
+        {
+          "task": "去携程，搜索从青岛到{input5}的飞机票，出发日期为2026年2月1日，到达时间为12点00的航班",
+          "instances": 3,
+          "len": 13,
+          "candidates": {
+            "input5": 3
+          }
+        },
+        {
+          "task": "去携程搜索1月21日从{input2}到{input5}，晚上10点到达的火车票",
+          "instances": 4,
+          "len": 15,
+          "candidates": {
+            "input2": 4,
+            "input5": 4
+          }
+        },
+        {
+          "task": "去携程，搜索{input2}附近全国畅行、赠送免费送车上门服务的租车服务",
+          "instances": 5,
+          "len": 11,
+          "candidates": {
+            "input2": 5
+          }
+        },
+        {
+          "task": "去携程，搜索{input2}附近无忧租、租期特惠的租车服务",
+          "instances": 3,
+          "len": 12,
+          "candidates": {
+            "input2": 3
+          }
+        },
+        {
+          "task": "去携程，搜索武汉到{input5}，出发日期为2026-01-29，出发时间为10:00-14:00的飞机票",
+          "instances": 3,
+          "len": 15,
+          "candidates": {
+            "input5": 3
+          }
+        },
+        {
+          "task": "去携程，搜索{input2}到{input6}，出发日期为2026-01-31，出发时间为19:00-23:00的飞机票",
+          "instances": 8,
+          "len": 16,
+          "candidates": {
+            "input2": 8,
+            "input6": 8
+          }
+        },
+        {
+          "task": "去携程，搜索从{input5}到{input12}的飞机票，出发日期为2026年2月9日，到达时间为9点40的航班",
+          "instances": 7,
+          "len": 24,
+          "candidates": {
+            "input5": 7,
+            "input12": 7
+          }
+        },
+        {
+          "task": "去携程，搜索从{input5}到{input12}的飞机票，出发日期为2026年2月6日，到达时间为20点55的航班",
+          "instances": 3,
+          "len": 25,
+          "candidates": {
+            "input5": 3,
+            "input12": 3
+          }
+        }
+      ]
+    },
+    "哔哩哔哩": {
+      "trajectories": 286,
+      "templates": 16,
+      "instances": 154,
+      "detail": [
+        {
+          "task": "去哔哩哔哩给{input0}的第一个视频点赞收藏",
+          "instances": 36,
+          "len": 5,
+          "candidates": {
+            "input0": 35
+          }
+        },
+        {
+          "task": "给哔哩哔哩的{input0}的第三个视频收藏",
+          "instances": 5,
+          "len": 6,
+          "candidates": {
+            "input0": 4
+          }
+        },
+        {
+          "task": "去哔哩哔哩，打开UP主“{input0}”的主页",
+          "instances": 14,
+          "len": 4,
+          "candidates": {
+            "input0": 13
+          }
+        },
+        {
+          "task": "去哔哩哔哩，打开UP主“{input0}”的主页",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去哔哩哔哩，在“{input0}”这个视频底下评论一句：“{input4}”",
+          "instances": 7,
+          "len": 7,
+          "candidates": {
+            "input0": 7,
+            "input4": 7
+          }
+        },
+        {
+          "task": "去哔哩哔哩帮我搜索{input0}",
+          "instances": 9,
+          "len": 3,
+          "candidates": {
+            "input0": 7
+          }
+        },
+        {
+          "task": "去哔哩哔哩帮我搜索{input0}",
+          "instances": 13,
+          "len": 3,
+          "candidates": {
+            "input0": 13
+          }
+        },
+        {
+          "task": "去哔哩哔哩，在“{input0}”这个视频底下评论一句：“{input3}”",
+          "instances": 6,
+          "len": 6,
+          "candidates": {
+            "input0": 6,
+            "input3": 6
+          }
+        },
+        {
+          "task": "去哔哩哔哩给用户「{input0}」发私信，内容为：{input5}",
+          "instances": 22,
+          "len": 8,
+          "candidates": {
+            "input0": 22,
+            "input5": 22
+          }
+        },
+        {
+          "task": "去哔哩哔哩帮我搜索{input0}",
+          "instances": 19,
+          "len": 4,
+          "candidates": {
+            "input0": 19
+          }
+        },
+        {
+          "task": "去哔哩哔哩把UP主{input0}的《{input3}》加入稍后再看",
+          "instances": 3,
+          "len": 7,
+          "candidates": {
+            "input0": 3,
+            "input3": 3
+          }
+        },
+        {
+          "task": "去哔哩哔哩发一条图文动态文字{input2}",
+          "instances": 5,
+          "len": 5,
+          "candidates": {
+            "input2": 4
+          }
+        },
+        {
+          "task": "去哔哩哔哩，给UP主“{input0}”发的《{input2}》点个赞",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input0": 3,
+            "input2": 3
+          }
+        },
+        {
+          "task": "去哔哩哔哩，给UP主“{input0}”发的《{input3}》点个赞",
+          "instances": 3,
+          "len": 7,
+          "candidates": {
+            "input0": 3,
+            "input3": 3
+          }
+        },
+        {
+          "task": "去哔哩哔哩，在up主-{input0}-的《{input3}》下评论：{input6}",
+          "instances": 3,
+          "len": 9,
+          "candidates": {
+            "input0": 3,
+            "input3": 3,
+            "input6": 3
+          }
+        },
+        {
+          "task": "去哔哩哔哩，取消关注那个叫“{input2}”的up主",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input2": 3
+          }
+        }
+      ]
+    },
+    "大众点评": {
+      "trajectories": 272,
+      "templates": 20,
+      "instances": 171,
+      "detail": [
+        {
+          "task": "去大众点评帮我找一家距离我步行10分钟内的{input1}",
+          "instances": 7,
+          "len": 7,
+          "candidates": {
+            "input1": 7
+          }
+        },
+        {
+          "task": "去大众点评帮我找一家距离我步行12分钟内的{input0}馆",
+          "instances": 3,
+          "len": 11,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去大众点评帮我找一家距离我步行20分钟内的{input0}店",
+          "instances": 13,
+          "len": 6,
+          "candidates": {
+            "input0": 13
+          }
+        },
+        {
+          "task": "去大众点评帮我查看附近的{input1}店",
+          "instances": 6,
+          "len": 6,
+          "candidates": {
+            "input1": 5
+          }
+        },
+        {
+          "task": "去大众点评帮我查看附近的{input0}店",
+          "instances": 22,
+          "len": 3,
+          "candidates": {
+            "input0": 22
+          }
+        },
+        {
+          "task": "去大众点评帮我查看附近的{input1}厅",
+          "instances": 16,
+          "len": 4,
+          "candidates": {
+            "input1": 14
+          }
+        },
+        {
+          "task": "去大众点评帮我查看附近的{input0}",
+          "instances": 18,
+          "len": 4,
+          "candidates": {
+            "input0": 18
+          }
+        },
+        {
+          "task": "去大众点评帮我收藏{input0}",
+          "instances": 36,
+          "len": 5,
+          "candidates": {
+            "input0": 36
+          }
+        },
+        {
+          "task": "去大众点评查一下{input0}的营业时间、地址和电话",
+          "instances": 6,
+          "len": 6,
+          "candidates": {
+            "input0": 6
+          }
+        },
+        {
+          "task": "去大众点评帮我查看{input0}附近的江鲜馆",
+          "instances": 3,
+          "len": 10,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去大众点评帮我查看{input1}附近的家常菜",
+          "instances": 4,
+          "len": 8,
+          "candidates": {
+            "input1": 4
+          }
+        },
+        {
+          "task": "大众点评帮我查看余杭{input0}附近的传统糕点铺",
+          "instances": 6,
+          "len": 9,
+          "candidates": {
+            "input0": 6
+          }
+        },
+        {
+          "task": "去大众点评帮我查看{input0}的江景咖啡馆",
+          "instances": 7,
+          "len": 7,
+          "candidates": {
+            "input0": 7
+          }
+        },
+        {
+          "task": "去大众点评帮我查看{input1}滨江天街店最近的评分",
+          "instances": 4,
+          "len": 5,
+          "candidates": {
+            "input1": 4
+          }
+        },
+        {
+          "task": "去大众点评帮我筛杭州{input2}附近还在营业的餐厅，按实时营业状态排序",
+          "instances": 4,
+          "len": 9,
+          "candidates": {
+            "input2": 4
+          }
+        },
+        {
+          "task": "去大众点评帮我搜杭州滨江天街附近有大桌可停车的西餐",
+          "instances": 3,
+          "len": 8,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去大众点评帮我查看{input2}附近的美食",
+          "instances": 3,
+          "len": 5,
+          "candidates": {
+            "input2": 3
+          }
+        },
+        {
+          "task": "去大众点评帮我推荐杭州{input1}附近评分高于4.3分且人均低于110元的农家菜馆",
+          "instances": 3,
+          "len": 10,
+          "candidates": {
+            "input1": 3
+          }
+        },
+        {
+          "task": "去大众点评帮我搜索附近的{input0}并查看优惠信息",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去大众点评帮我搜索附近的{input0}并查看开放时间",
+          "instances": 4,
+          "len": 5,
+          "candidates": {
+            "input0": 4
+          }
+        }
+      ]
+    },
+    "京东": {
+      "trajectories": 192,
+      "templates": 11,
+      "instances": 80,
+      "detail": [
+        {
+          "task": "去京东帮我搜索{input0}并收藏",
+          "instances": 5,
+          "len": 5,
+          "candidates": {
+            "input0": 5
+          }
+        },
+        {
+          "task": "去京东购买价格最低的智能{input0}，并立即支付",
+          "instances": 12,
+          "len": 4,
+          "candidates": {
+            "input0": 8
+          }
+        },
+        {
+          "task": "去京东帮我搜索{input0}并收藏",
+          "instances": 14,
+          "len": 3,
+          "candidates": {
+            "input0": 13
+          }
+        },
+        {
+          "task": "去京东帮我购买150元左右的{input0}，并下单付款",
+          "instances": 3,
+          "len": 8,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去京东查看{input4}订单的订单状态",
+          "instances": 5,
+          "len": 7,
+          "candidates": {
+            "input4": 3
+          }
+        },
+        {
+          "task": "去京东查看{input4}订单的订单状态",
+          "instances": 3,
+          "len": 9,
+          "candidates": {
+            "input4": 2
+          }
+        },
+        {
+          "task": "去京东帮我搜索{input0}",
+          "instances": 6,
+          "len": 4,
+          "candidates": {
+            "input0": 5
+          }
+        },
+        {
+          "task": "去京东帮我搜索{input0}",
+          "instances": 14,
+          "len": 3,
+          "candidates": {
+            "input0": 11
+          }
+        },
+        {
+          "task": "去京东关注{input1}",
+          "instances": 11,
+          "len": 7,
+          "candidates": {
+            "input1": 6
+          }
+        },
+        {
+          "task": "去京东新增一个收货地址，姓名为{input5}，地址为{input10}，联系方式：{input7}",
+          "instances": 3,
+          "len": 14,
+          "candidates": {
+            "input5": 2,
+            "input7": 2,
+            "input10": 2
+          }
+        },
+        {
+          "task": "去京东帮我搜索{input0}并查看商品详情",
+          "instances": 4,
+          "len": 6,
+          "candidates": {
+            "input0": 2
+          }
+        }
+      ]
+    },
+    "美团": {
+      "trajectories": 168,
+      "templates": 11,
+      "instances": 79,
+      "detail": [
+        {
+          "task": "去美团帮我搜索附近的{input0}并查看服务范围",
+          "instances": 8,
+          "len": 5,
+          "candidates": {
+            "input0": 5
+          }
+        },
+        {
+          "task": "去美团帮我搜索{input1}并查看药品价格",
+          "instances": 7,
+          "len": 4,
+          "candidates": {
+            "input1": 5
+          }
+        },
+        {
+          "task": "去美团帮我搜索{input0}并查看会员价格",
+          "instances": 9,
+          "len": 5,
+          "candidates": {
+            "input0": 6
+          }
+        },
+        {
+          "task": "去美团帮我搜索{input0}并查看服务项目",
+          "instances": 14,
+          "len": 6,
+          "candidates": {
+            "input0": 10
+          }
+        },
+        {
+          "task": "去美团帮我搜索{input1}并查看价格",
+          "instances": 3,
+          "len": 4,
+          "candidates": {
+            "input1": 3
+          }
+        },
+        {
+          "task": "去美团帮我搜索附近的{input0}",
+          "instances": 21,
+          "len": 3,
+          "candidates": {
+            "input0": 20
+          }
+        },
+        {
+          "task": "去美团帮我搜索附近的{input1}并查看人均消费",
+          "instances": 3,
+          "len": 5,
+          "candidates": {
+            "input1": 2
+          }
+        },
+        {
+          "task": "去美团帮我查看{input1}的{input4}",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input1": 3,
+            "input4": 3
+          }
+        },
+        {
+          "task": "去美团帮我点{input0}的{input3}1个",
+          "instances": 3,
+          "len": 12,
+          "candidates": {
+            "input0": 3,
+            "input3": 3
+          }
+        },
+        {
+          "task": "去美团帮我搜索附近的{input1}店并查看特色菜品",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input1": 2,
+            "input4": 2
+          }
+        },
+        {
+          "task": "去美团帮我搜索附近的{input1}店并收藏",
+          "instances": 5,
+          "len": 6,
+          "candidates": {
+            "input1": 5
+          }
+        }
+      ]
+    },
+    "淘宝": {
+      "trajectories": 166,
+      "templates": 12,
+      "instances": 86,
+      "detail": [
+        {
+          "task": "去淘宝帮我搜索{input0}并下单付款",
+          "instances": 5,
+          "len": 5,
+          "candidates": {
+            "input0": 5
+          }
+        },
+        {
+          "task": "去淘宝帮我搜索{input0}并下单付款",
+          "instances": 13,
+          "len": 6,
+          "candidates": {
+            "input0": 12
+          }
+        },
+        {
+          "task": "去淘宝帮我搜索性价比最高的{input0}并下单付款",
+          "instances": 3,
+          "len": 10,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去淘宝帮我购买450元左右的{input0}，并下单付款",
+          "instances": 4,
+          "len": 9,
+          "candidates": {
+            "input0": 4
+          }
+        },
+        {
+          "task": "去淘宝帮我购买520元左右的{input0}，并下单付款",
+          "instances": 4,
+          "len": 7,
+          "candidates": {
+            "input0": 4
+          }
+        },
+        {
+          "task": "去淘宝帮我搜索{input0}",
+          "instances": 24,
+          "len": 5,
+          "candidates": {
+            "input0": 24
+          }
+        },
+        {
+          "task": "去淘宝帮我搜索{input0}",
+          "instances": 3,
+          "len": 5,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去淘宝帮我搜索{input0}",
+          "instances": 12,
+          "len": 4,
+          "candidates": {
+            "input0": 12
+          }
+        },
+        {
+          "task": "去淘宝帮我搜索{input0}",
+          "instances": 4,
+          "len": 8,
+          "candidates": {
+            "input0": 4
+          }
+        },
+        {
+          "task": "去淘宝帮我搜索{input0}",
+          "instances": 3,
+          "len": 7,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去淘宝帮我搜索{input0}",
+          "instances": 7,
+          "len": 3,
+          "candidates": {
+            "input0": 7
+          }
+        },
+        {
+          "task": "去淘宝，帮我新增一个收货地址，姓名为{input5}，地址为{input3}，联系方式：{input6}",
+          "instances": 4,
+          "len": 9,
+          "candidates": {
+            "input3": 4,
+            "input5": 4,
+            "input6": 4
+          }
+        }
+      ]
+    },
+    "拼多多": {
+      "trajectories": 139,
+      "templates": 8,
+      "instances": 65,
+      "detail": [
+        {
+          "task": "去拼多多购买价格最低的{input0}，并下单支付",
+          "instances": 7,
+          "len": 6,
+          "candidates": {
+            "input0": 7
+          }
+        },
+        {
+          "task": "去拼多多帮我搜索{input0}并下单付款",
+          "instances": 8,
+          "len": 6,
+          "candidates": {
+            "input0": 7
+          }
+        },
+        {
+          "task": "去拼多多帮我搜索{input0}并下单付款",
+          "instances": 8,
+          "len": 5,
+          "candidates": {
+            "input0": 8
+          }
+        },
+        {
+          "task": "去拼多多帮我搜索{input0}",
+          "instances": 7,
+          "len": 3,
+          "candidates": {
+            "input0": 7
+          }
+        },
+        {
+          "task": "去拼多多帮我搜索{input0}",
+          "instances": 18,
+          "len": 4,
+          "candidates": {
+            "input0": 17
+          }
+        },
+        {
+          "task": "去拼多多，帮我复购一单{input2}",
+          "instances": 5,
+          "len": 7,
+          "candidates": {
+            "input2": 5
+          }
+        },
+        {
+          "task": "去拼多多帮我搜索{input0}并下单付款",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去拼多多帮我搜索{input0}",
+          "instances": 9,
+          "len": 5,
+          "candidates": {
+            "input0": 9
+          }
+        }
+      ]
+    },
+    "网易云音乐": {
+      "trajectories": 135,
+      "templates": 3,
+      "instances": 26,
+      "detail": [
+        {
+          "task": "使用网易云播放 米津玄師 的歌曲《{input1}》",
+          "instances": 13,
+          "len": 5,
+          "candidates": {
+            "input1": 13
+          }
+        },
+        {
+          "task": "去网易云音乐，搜索并播放歌单“{input1}”中的第8首歌曲",
+          "instances": 6,
+          "len": 7,
+          "candidates": {
+            "input1": 6
+          }
+        },
+        {
+          "task": "去网易云音乐，搜索并播放歌单“{input1}”中的第1首歌曲",
+          "instances": 7,
+          "len": 6,
+          "candidates": {
+            "input1": 7
+          }
+        }
+      ]
+    },
+    "饿了么": {
+      "trajectories": 111,
+      "templates": 7,
+      "instances": 35,
+      "detail": [
+        {
+          "task": "去饿了么帮我点{input0}的波霸奶茶，并下单支付",
+          "instances": 3,
+          "len": 4,
+          "candidates": {
+            "input0": 3
+          }
+        },
+        {
+          "task": "去饿了么帮我点{input0}的霸气草莓，并下单支付",
+          "instances": 7,
+          "len": 3,
+          "candidates": {
+            "input0": 7
+          }
+        },
+        {
+          "task": "去饿了么帮我点{input0}的霸气草莓，并下单支付",
+          "instances": 3,
+          "len": 4,
+          "candidates": {
+            "input0": 2,
+            "input2": 2
+          }
+        },
+        {
+          "task": "去饿了么帮我点{input1}的3杯黄焖牛肉饭，3杯黄焖排骨饭，以及3杯{input1}",
+          "instances": 3,
+          "len": 3,
+          "candidates": {
+            "input1": 3
+          }
+        },
+        {
+          "task": "去饿了么帮我搜索附近的{input0}店并查看优惠活动",
+          "instances": 9,
+          "len": 4,
+          "candidates": {
+            "input0": 5
+          }
+        },
+        {
+          "task": "去饿了么帮我搜索附近的{input0}店并查看用户评价",
+          "instances": 7,
+          "len": 5,
+          "candidates": {
+            "input0": 6
+          }
+        },
+        {
+          "task": "去饿了么帮我点一份{input0}，送到小区",
+          "instances": 3,
+          "len": 6,
+          "candidates": {
+            "input0": 3
+          }
+        }
+      ]
+    }
+  },
+  "warnings": []
+}

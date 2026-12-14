@@ -1,0 +1,134 @@
+[
+  {
+    "task": "去饿了么帮我点{input0}的波霸奶茶，并下单支付",
+    "trajectory": [
+      "click 饿了么",
+      "input {input0}",
+      "wait",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "一点点",
+        "真功夫",
+        "黄焖鸡米饭"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去饿了么帮我点{input0}的霸气草莓，并下单支付",
+    "trajectory": [
+      "click 饿了么",
+      "input {input0}",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "咖啡店",
+        "奈雪的茶",
+        "汉堡店",
+        "沙县小吃",
+        "炸鸡",
+        "肯德基",
+        "附近的饺子店"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去饿了么帮我点{input0}的霸气草莓，并下单支付",
+    "trajectory": [
+      "click 饿了么",
+      "input {input0}",
+      "click 屏幕左下角的“美团外卖”应用图标",
+      "input {input2}"
+    ],
+    "candidates": {
+      "input0": [
+        "奈雪的茶",
+        "附近的汉堡店"
+      ],
+      "input2": [
+        "奈雪的茶",
+        "套餐"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去饿了么帮我点{input1}的3杯黄焖牛肉饭，3杯黄焖排骨饭，以及3杯{input1}",
+    "trajectory": [
+      "click 饿了么",
+      "click 页面左上角的“美食外卖”图标",
+      "input {input1}"
+    ],
+    "candidates": {
+      "input1": [
+        "日料",
+        "饺子馆",
+        "黄焖鸡米饭"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去饿了么帮我搜索附近的{input0}店并查看优惠活动",
+    "trajectory": [
+      "click 饿了么",
+      "input {input0}",
+      "wait",
+      "click 搜索结果列表中的“必胜客(杭州保利天汇店)”"
+    ],
+    "candidates": {
+      "input0": [
+        "披萨",
+        "烤鱼",
+        "米线",
+        "螺蛳粉",
+        "麻辣烫"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去饿了么帮我搜索附近的{input0}店并查看用户评价",
+    "trajectory": [
+      "click 饿了么",
+      "input {input0}",
+      "wait",
+      "click 列表中的“瑞幸咖啡(恒鼎大厦店)”店铺信息区域",
+      "click 页面中部的“评价 360”标签"
+    ],
+    "candidates": {
+      "input0": [
+        "冒菜",
+        "咖啡",
+        "咖啡店",
+        "炸鸡",
+        "附近的火锅店",
+        "麻辣烫"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去饿了么帮我点一份{input0}，送到小区",
+    "trajectory": [
+      "click 饿了么",
+      "input {input0}",
+      "wait",
+      "click 列表中的第一个店铺“鸭京味·北京烤鸭(龙湖天街店)”",
+      "click “北京烤鸭半只双人套餐”右侧的“选规格”按钮",
+      "click 商品规格选择弹窗底部的“选好了”按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "奶茶",
+        "烤鸭",
+        "烧烤店"
+      ]
+    },
+    "dependency": "no"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "per_app": {
+    "京东": {
+      "tasks_done": 66,
+      "tasks_total": 66,
+      "hits": 437,
+      "misses": 41,
+      "steps": 478,
+      "reuse_rate": 0.9142,
+      "seconds": 190.3
+    },
+    "哔哩哔哩": {
+      "tasks_done": 721,
+      "tasks_total": 721,
+      "hits": 4916,
+      "misses": 61,
+      "steps": 4977,
+      "reuse_rate": 0.9877,
+      "seconds": 3252.2
+    },
+    "大众点评": {
+      "tasks_done": 163,
+      "tasks_total": 163,
+      "hits": 1245,
+      "misses": 35,
+      "steps": 1280,
+      "reuse_rate": 0.9727,
+      "seconds": 478.5
+    },
+    "微博": {
+      "tasks_done": 283,
+      "tasks_total": 544,
+      "hits": 2525,
+      "misses": 17,
+      "steps": 2542,
+      "reuse_rate": 0.9933,
+      "seconds": 1156.5
+    }
+  },
+  "total": {
+    "hits": 9123,
+    "misses": 154,
+    "steps": 9277,
+    "reuse_rate": 0.9834,
+    "tasks_done": 1233,
+    "tasks_total": 1494
+  }
+}

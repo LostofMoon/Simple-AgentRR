@@ -1,0 +1,252 @@
+[
+  {
+    "task": "去美团帮我搜索附近的{input0}并查看服务范围",
+    "trajectory": [
+      "click 美团",
+      "input {input0}",
+      "wait",
+      "click 列表中的第一个商家“小红花干洗到家洗衣洗鞋杭州”",
+      "click 信息/设施标签"
+    ],
+    "candidates": {
+      "input0": [
+        "干洗店",
+        "舞蹈教室",
+        "附近的推拿店",
+        "附近的瑜伽馆",
+        "附近的甜品店"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我搜索{input1}并查看药品价格",
+    "trajectory": [
+      "click 美团",
+      "click 服务列表右上角的“看病买药”图标",
+      "input {input1}",
+      "wait"
+    ],
+    "candidates": {
+      "input1": [
+        "儿童乐园",
+        "免配送费",
+        "自助餐",
+        "附近的快餐店",
+        "附近的药店"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我搜索{input0}并查看会员价格",
+    "trajectory": [
+      "click 美团",
+      "input {input0}",
+      "wait",
+      "click 列表中的第一个健身房条目‘隐士健身·高尔夫’",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "全聚德烤鸭套餐",
+        "咖啡店",
+        "游泳馆",
+        "舞蹈教室",
+        "西贝莜面村",
+        "附近的健身房"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我搜索{input0}并查看服务项目",
+    "trajectory": [
+      "click 美团",
+      "input {input0}",
+      "wait",
+      "click 列表中的第一个店铺“艾贝尔宠物医院·猫科...”",
+      "wait",
+      "click 服务展示标签"
+    ],
+    "candidates": {
+      "input0": [
+        "华莱士",
+        "密室逃脱",
+        "桌游吧",
+        "烧烤",
+        "粤菜馆",
+        "素食餐厅",
+        "西餐厅",
+        "附近的健身房",
+        "附近的宠物店",
+        "韩式料理"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我搜索{input1}并查看价格",
+    "trajectory": [
+      "click 美团",
+      "wait",
+      "input {input1}",
+      "wait"
+    ],
+    "candidates": {
+      "input1": [
+        "绝味鸭脖",
+        "附近的洗车店",
+        "附近的美食"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我搜索附近的{input0}",
+    "trajectory": [
+      "click 美团",
+      "input {input0}",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "剧本杀",
+        "咖啡店",
+        "奶茶",
+        "密室逃脱",
+        "桌游吧",
+        "游泳馆",
+        "烧烤",
+        "瑞幸咖啡",
+        "花店",
+        "足疗",
+        "附近的健身房",
+        "附近的咖啡店",
+        "附近的宠物店",
+        "附近的推拿店",
+        "附近的棋牌室",
+        "附近的瑜伽馆",
+        "附近的电影院",
+        "附近的药店",
+        "附近的蛋糕店",
+        "食品安全"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我搜索附近的{input1}并查看人均消费",
+    "trajectory": [
+      "click 美团",
+      "click 美食图标",
+      "input {input1}",
+      "wait",
+      "click 搜索结果列表中的第一个酒吧条目“送你回家·餐酒吧bistro&水烟Shisha Bar(莲塘店)”"
+    ],
+    "candidates": {
+      "input1": [
+        "KTV",
+        "酒吧"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我查看{input1}的{input4}",
+    "trajectory": [
+      "click 美团",
+      "wait",
+      "input {input1}",
+      "wait",
+      "click 搜索结果中的第一个门店条目“必胜客 (杭州保利天汇店)”",
+      "input {input4}"
+    ],
+    "candidates": {
+      "input1": [
+        "外婆家",
+        "庆丰包子铺",
+        "必胜客"
+      ],
+      "input4": [
+        "外卖配送费",
+        "招牌菜",
+        "推荐菜品"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我点{input0}的{input3}1个",
+    "trajectory": [
+      "click 美团",
+      "input {input0}",
+      "wait",
+      "click 搜索结果列表中的第一个商家‘必胜客 (杭州保利天汇店)’",
+      "input {input3}",
+      "click ‘超级至尊披萨铁盘’商品旁的‘选规格’按钮",
+      "click 弹窗底部的‘+ 加入购物车’按钮",
+      "click 弹窗底部的关闭按钮（X图标）",
+      "click 底部的‘去结算’按钮",
+      "click 底部的‘提交订单’按钮",
+      "click 弹窗中的‘无需餐具’按钮",
+      "click 弹窗右上角的关闭按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "必胜客",
+        "绝味鸭脖",
+        "赛百味"
+      ],
+      "input3": [
+        "意大利经典三明治",
+        "超级至尊披萨",
+        "鸭翅"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我搜索附近的{input1}店并查看特色菜品",
+    "trajectory": [
+      "click 美团",
+      "click 首页中部的“外卖”图标",
+      "input {input1}",
+      "wait",
+      "click 鮨酒精致料理和牛烧 (杭州店) 店铺图片和名称",
+      "input {input4}"
+    ],
+    "candidates": {
+      "input1": [
+        "日料",
+        "面馆"
+      ],
+      "input4": [
+        "和牛寿喜烧",
+        "招牌菜"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去美团帮我搜索附近的{input1}店并收藏",
+    "trajectory": [
+      "click 美团",
+      "click 页面中部的“美食”分类图标",
+      "input {input1}",
+      "wait",
+      "click 店铺列表中的“三喜·正本匠心日料(滨江天街店)”",
+      "click 页面顶部导航栏右侧的星形收藏图标"
+    ],
+    "candidates": {
+      "input1": [
+        "川菜馆",
+        "日料",
+        "汉堡王",
+        "泰国菜",
+        "西餐厅"
+      ]
+    },
+    "dependency": "no"
+  }
+]

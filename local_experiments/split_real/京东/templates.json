@@ -1,0 +1,250 @@
+[
+  {
+    "task": "去京东帮我搜索{input0}并收藏",
+    "trajectory": [
+      "click 京东",
+      "input {input0}",
+      "wait",
+      "click 商品列表中的第一个商品，标题为“IMF直营【顶配50000M】充电宝”",
+      "click 页面右上角的星形收藏图标"
+    ],
+    "candidates": {
+      "input0": [
+        "充电宝",
+        "台灯",
+        "手表",
+        "水杯",
+        "键盘"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东购买价格最低的智能{input0}，并立即支付",
+    "trajectory": [
+      "click 京东",
+      "input {input0}",
+      "click 页面中央的红色“快速验证”按钮",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "充电宝",
+        "剃须刀",
+        "厨房用品",
+        "台灯",
+        "吸尘器",
+        "手表",
+        "智能手表",
+        "空气净化器"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东帮我搜索{input0}并收藏",
+    "trajectory": [
+      "click 京东",
+      "input {input0}",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "保温杯",
+        "冰箱",
+        "冲锋衣",
+        "品牌馆",
+        "手机壳",
+        "棉袜",
+        "牛仔裤男",
+        "电视",
+        "电饭煲",
+        "短袖T恤",
+        "笔记本电脑",
+        "运动内衣",
+        "雨伞"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东帮我购买150元左右的{input0}，并下单付款",
+    "trajectory": [
+      "click 京东",
+      "input {input0}",
+      "wait",
+      "click 搜索结果列表中名为“小米 (MI) 手环10”的商品卡片",
+      "click 屏幕底部红色的“领取补贴购买”按钮",
+      "wait",
+      "click 页面底部的红色“提交订单 ¥269.00”按钮",
+      "click 页面底部的红色“确认付款”按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "智能运动手环",
+        "粉色新百伦跑鞋",
+        "黑色耐克运动鞋"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东查看{input4}订单的订单状态",
+    "trajectory": [
+      "click 京东",
+      "wait",
+      "click 底部导航栏的“我的”图标",
+      "click 位于订单状态概览区域右侧的“全部”按钮",
+      "click 顶部的搜索框",
+      "input {input4}",
+      "click 搜索按钮"
+    ],
+    "candidates": {
+      "input4": [
+        "戴森吹风机",
+        "海飞丝去屑洗发水",
+        "香奈儿香水"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东查看{input4}订单的订单状态",
+    "trajectory": [
+      "click 京东",
+      "wait",
+      "click 底部导航栏的“我的”图标",
+      "click 全部订单按钮",
+      "click 顶部的搜索框",
+      "input {input4}",
+      "click 搜索框右侧的红色搜索按钮",
+      "click 订单详情中的“去支付”按钮",
+      "wait"
+    ],
+    "candidates": {
+      "input4": [
+        "小天鹅洗衣机",
+        "百威啤酒"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东帮我搜索{input0}",
+    "trajectory": [
+      "click 京东",
+      "input {input0}",
+      "wait",
+      "click 页面中央的红色“快速验证”按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "京东国际",
+        "企业购",
+        "儿童玩具",
+        "皮带",
+        "运动鞋"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东帮我搜索{input0}",
+    "trajectory": [
+      "click 京东",
+      "input {input0}",
+      "click 页面中央红色的“快速验证”按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "哑铃",
+        "手表",
+        "数据线",
+        "沙滩裤",
+        "空调",
+        "耳机",
+        "运动水杯",
+        "连衣裙",
+        "铅笔盒",
+        "键盘",
+        "零食礼盒"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东关注{input1}",
+    "trajectory": [
+      "click 京东",
+      "click @575,342",
+      "input {input1}",
+      "click @1104,203",
+      "wait",
+      "click @630,490",
+      "click @1134,2041"
+    ],
+    "candidates": {
+      "input1": [
+        "Apple",
+        "三只松鼠旗舰店",
+        "伊利牛奶官方旗舰店",
+        "联想京东自营旗舰店",
+        "苏泊尔炊具官方旗舰店",
+        "阿迪达斯官方旗舰店"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东新增一个收货地址，姓名为{input5}，地址为{input10}，联系方式：{input7}",
+    "trajectory": [
+      "click 京东",
+      "click 底部导航栏右侧的“我的”图标",
+      "click 右上角的“设置”图标",
+      "click 地址管理",
+      "click 页面底部的“新增收货地址”按钮",
+      "click 收货人输入框",
+      "input {input5}",
+      "click 手机号输入框",
+      "input {input7}",
+      "click 地址输入框",
+      "click 搜索框，提示文字为“输入小区/写字楼等”",
+      "input {input10}",
+      "click 搜索结果中的“湖南长沙艺术学校(新校区)”",
+      "click 页面底部的“确认”按钮"
+    ],
+    "candidates": {
+      "input5": [
+        "吴十",
+        "王五"
+      ],
+      "input7": [
+        "13388889999",
+        "15000000000"
+      ],
+      "input10": [
+        "深圳南山区人民医院",
+        "湖南长沙艺术学校"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去京东帮我搜索{input0}并查看商品详情",
+    "trajectory": [
+      "click 京东",
+      "input {input0}",
+      "wait",
+      "wait",
+      "wait",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "数据线",
+        "洗面奶"
+      ]
+    },
+    "dependency": "no"
+  }
+]

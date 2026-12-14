@@ -1,0 +1,187 @@
+[
+  {
+    "task": "去拼多多购买价格最低的{input0}，并下单支付",
+    "trajectory": [
+      "click 拼多多",
+      "input {input0}",
+      "click 价格筛选按钮",
+      "click 商品列表中价格为32元的“夏季水洗天丝夏凉被四件套”",
+      "click 页面底部的“发起拼单”按钮",
+      "click “无需凑单 仅 ¥32”按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "iPhone 15 Pro Max",
+        "vivo X100",
+        "四件套",
+        "太阳镜",
+        "女士连衣裙",
+        "戴尔护眼照明官方旗舰店",
+        "笔记本电脑"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去拼多多帮我搜索{input0}并下单付款",
+    "trajectory": [
+      "click 拼多多",
+      "input {input0}",
+      "click 商品列表中的“法国兰蔻妮护肤品小黑瓶套装”",
+      "click 底部的“直接拼成”按钮",
+      "click 弹窗底部的‘无需凑单 仅 ¥258’按钮",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "保温杯",
+        "化妆品",
+        "小米14",
+        "手表",
+        "护肤品",
+        "显示器增高架",
+        "零食"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去拼多多帮我搜索{input0}并下单付款",
+    "trajectory": [
+      "click 拼多多",
+      "input {input0}",
+      "click 搜索结果列表中的“99款豪华零食大礼包”商品图片",
+      "click 商品详情页底部右侧的“发起拼单”按钮",
+      "click 确认订单页面底部的“现在买，仅¥168”按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "AirPods Pro",
+        "儿童玩具",
+        "华硕官方旗舰店",
+        "惠普官方旗舰店",
+        "收纳盒",
+        "美的空调",
+        "雨伞",
+        "零食大礼包"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去拼多多帮我搜索{input0}",
+    "trajectory": [
+      "click 拼多多",
+      "input {input0}",
+      "wait"
+    ],
+    "candidates": {
+      "input0": [
+        "iPhone 15",
+        "办公文具",
+        "台灯",
+        "护肤面膜",
+        "无线耳机",
+        "汽车配件",
+        "运动服装"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去拼多多帮我搜索{input0}",
+    "trajectory": [
+      "click 拼多多",
+      "input {input0}",
+      "click 顶部的“综合”筛选按钮",
+      "click 好评排序选项"
+    ],
+    "candidates": {
+      "input0": [
+        "U盘",
+        "iPhone 16",
+        "佳能R50相机",
+        "保温杯",
+        "儿童玩具",
+        "充电宝",
+        "南极人旗舰店",
+        "大宝旗舰店",
+        "完美日记口红",
+        "格力空调",
+        "海尔官方旗舰店",
+        "猫人MIIOW官方旗舰店",
+        "珀莱雅官方旗舰店",
+        "网易严选宠物零食专卖店",
+        "罗技K251键盘",
+        "韩束官方旗舰店",
+        "飞利浦电动牙刷"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去拼多多，帮我复购一单{input2}",
+    "trajectory": [
+      "click 拼多多",
+      "click 底部导航栏的“个人中心”图标",
+      "click “我的订单”区域右侧的“查看全部”文本链接",
+      "input {input2}",
+      "click 订单卡片下方的“再次拼单”按钮",
+      "click 页面底部红色的“发起拼单”按钮",
+      "click 页面底部红色的“立即支付 ¥375”按钮"
+    ],
+    "candidates": {
+      "input2": [
+        "厨房置物架",
+        "无糖可乐",
+        "杯子",
+        "洗脸巾",
+        "蓝牙耳机"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去拼多多帮我搜索{input0}并下单付款",
+    "trajectory": [
+      "click 拼多多",
+      "input {input0}",
+      "wait",
+      "click 搜索结果列表中第一个黑色双肩背包商品的图片",
+      "click 页面底部红色的“发起拼单”按钮",
+      "click 页面底部红色的“立即支付 ¥128”按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "宏碁官方旗舰店",
+        "联合利华官方旗舰店",
+        "背包"
+      ]
+    },
+    "dependency": "no"
+  },
+  {
+    "task": "去拼多多帮我搜索{input0}",
+    "trajectory": [
+      "click 拼多多",
+      "input {input0}",
+      "wait",
+      "click 页面顶部右侧的“筛选”按钮",
+      "click 筛选面板底部的“确认 (1万+件商品)”按钮"
+    ],
+    "candidates": {
+      "input0": [
+        "BKT人体工学椅",
+        "BKT官方旗舰店",
+        "华为Watch GT 4",
+        "华为mate80",
+        "华为手环10",
+        "大疆Mini 4 Pro无人机",
+        "网易严选冻干猫粮",
+        "耐克跑鞋",
+        "食品"
+      ]
+    },
+    "dependency": "no"
+  }
+]
